@@ -1,0 +1,25 @@
+name: face_sdk
+description: Plugin Flutter untuk Liveness Detection, Face Matching 1:1, dan Pose Estimation.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  tflite_flutter: ^0.11.0
+  google_mlkit_face_detection: ^0.12.0
+  image: ^4.2.0
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  crypto: ^3.0.3
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
